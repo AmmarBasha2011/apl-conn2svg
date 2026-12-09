@@ -1,20 +1,20 @@
 {
-  "name": "conn2svg",
-  "package": "conn2svg",
-  "version": "1.0.0",
-  "title": "مكتبة conn2svg — مكتبة conn2svg للغة APL للغة APL",
-  "description": "مكتبة conn2svg للغة APL. كلمات عربية للغة APL تلف حزمة conn2svg.",
-  "entry": "conn2svg_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "conn2svg"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "conn2svg"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-conn2svg"
+ "name": "conn2svg",
+ "package": "conn2svg",
+ "version": "1.0.0",
+ "title": "مكتبة conn2svg للغة APL",
+ "description": "مكتبة conn2svg للغة APL. كلمات عربية للغة APL تلف حزمة conn2svg.",
+ "entry": "conn2svg_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "conn2svg"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "conn2svg"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-conn2svg"
 }
