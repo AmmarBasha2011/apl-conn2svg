@@ -3,7 +3,7 @@
  "package": "conn2svg",
  "version": "1.0.0",
  "title": "مكتبة conn2svg للغة APL",
- "description": "مكتبة conn2svg للغة APL. كلمات عربية للغة APL تلف حزمة conn2svg.",
+ "description": "رسم مخططات أطراف الموصّلات بصيغة SVG بأسماء عربية: الأطراف وأنماطها.",
  "entry": "conn2svg_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
