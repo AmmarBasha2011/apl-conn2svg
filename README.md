@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة conn2svg للغة APL
 
 مكتبة conn2svg للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `conn2svg`.
